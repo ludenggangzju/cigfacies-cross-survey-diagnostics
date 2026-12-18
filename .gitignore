@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Large data / weights / run outputs — archived on Zenodo, not in git
+Input_Data/benchmark_skeleton/
+Input_Data/field/F3/
+Input_Data/field/Penobscot/*.npy
+Input_Data/field/Parihaka/
+Input_Data/derived_cache/
+Model_Weights/weights/best_model.pt
+Model_Weights/tables/
+Model_Weights/figures/
+
+# Exception: keep the tiny split metadata and the example data tracked
+!Input_Data/field/Penobscot/split_train_val_test_penobscot.json
+!examples/example_data/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
