@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cigfacies-cross-survey-diagnostics: reproduction code for a reproducible diagnostic framework for cross-survey evaluation of skeleton-based seismic reflection-configuration classifiers"
+type: software
+authors:
+  - family-names: Lu
+    given-names: Denggang
+  - family-names: Fang
+    given-names: Yutong
+  - family-names: Jia
+    given-names: W.
+  - family-names: Ren
+    given-names: Q.
+year: 2026
+license: MIT
+repository-code: "https://github.com/ludenggangzju/cigfacies-cross-survey-diagnostics"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24820958
+    description: "Permanent archive of the full data, weights and reproduction package"
+abstract: >-
+  Source code for the four-module diagnostic framework (input/preprocessing
+  consistency, mapping-free transfer diagnostics, spatial-shortcut audit and
+  sensitivity tests) used to evaluate cross-survey transfer of skeleton-based
+  seismic reflection-configuration classifiers in Lu et al. (2026),
+  Computers & Geosciences.
+keywords:
+  - seismic facies classification
+  - cross-survey evaluation
+  - reproducibility
+  - domain generalisation
+  - shortcut learning
+  - skeletonisation

@@ -1,0 +1,9 @@
+# Runtime for cigfacies_analysis.py and train_baseline.py
+# Python 3.9; the whole study was run on CPU (16 threads, ~25 h end to end).
+torch==1.13.1
+torchvision==0.14.1
+numpy==1.26.4
+scipy>=1.9
+scikit-learn>=1.1
+scikit-image>=0.19
+matplotlib>=3.5
